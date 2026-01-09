@@ -1,6 +1,6 @@
 # Inference Verification to Detect Model Weight Exfiltration.
 
-This repo is associated with [Verifying LLM Inference to Detect Model Weight Exfiltration](https://arxiv.org/abs/2511.02620)
+This repo is associated with Verifying LLM Inference to Detect Model Weight Exfiltration.
 
 <table>
 <tr>
@@ -90,22 +90,3 @@ This repository contains code for inference verification applied to preventing m
 - **Inverse Probability Transform (IPT) Likelihood Score (IPT-LS)** - implemented in the codebase as **Convolved Gaussian Score (CGS)**
 - **Gumbel Max Likelihood Score (GM-LS)** - implemented in the codebase as **Gumbel Likelihood Score (GLS)**
 
-- 
-## Code Contributors:
-* Adam Karvonen
-* Daniel Reuter
-* Roy Rinberg
-
-
-## Citation
-```
-@misc{rinberg2025verifyingllminferenceprevent,
-      title={Verifying LLM Inference to Prevent Model Weight Exfiltration}, 
-      author={Roy Rinberg and Adam Karvonen and Alex Hoover and Daniel Reuter and Keri Warr},
-      year={2025},
-      eprint={2511.02620},
-      archivePrefix={arXiv},
-      primaryClass={cs.CR},
-      url={https://arxiv.org/abs/2511.02620}, 
-}
-```
